@@ -1,0 +1,68 @@
+=======================================================
+STUDENT ACADEMIC PERFORMANCE ANALYSIS
+=======================================================
+
+--- DATASET PREVIEW ---
+ Student_ID Student_Name  Mathematics  Science  English  Computer  History
+          1 Aarav Sharma           85     78.0       92        88       81
+          2   Diya Patel           92     89.0       95        94       90
+          3  Rohan Mehta           67     72.0       70        75       68
+          4  Anaya Singh           76     81.0       79        84       77
+          5  Kabir Joshi           55     61.0       58        65       60
+
+--- MISSING VALUES BEFORE CLEANING ---
+Student_ID      0
+Student_Name    0
+Mathematics     0
+Science         1
+English         0
+Computer        0
+History         0
+
+--- OVERALL STATISTICS ---
+Class average: 77.78
+Highest student average: 95.00
+Lowest student average: 50.00
+Overall subject-mark average: 77.78
+
+--- STUDENT RESULTS ---
+   Student_Name  Total_Marks  Average_Marks Grade
+      Myra Shah   475.000000          95.00     A
+     Diya Patel   460.000000          92.00     A
+     Isha Desai   447.000000          89.40     B
+   Aarav Sharma   424.000000          84.80     B
+   Saanvi Gupta   416.000000          83.20     B
+    Anaya Singh   397.000000          79.40     C
+     Aditya Rao   369.111111          73.82     C
+    Rohan Mehta   352.000000          70.40     C
+    Kabir Joshi   299.000000          59.80     E
+Vihaan Kulkarni   250.000000          50.00     E
+
+--- SUBJECT-WISE AVERAGES ---
+Mathematics    75.60
+Science        78.11
+English        78.30
+Computer       80.70
+History        76.20
+
+--- PERFORMANCE INSIGHTS ---
+Top performer: Myra Shah (95.00, Grade A)
+Needs the most support: Vihaan Kulkarni (50.00, Grade E)
+Students scoring 75 or above: 6
+Students scoring below 50: 0
+
+--- COMPLETED ---
+Cleaned analysis results saved to: student_analysis_results.csv
+Charts saved in: charts/
+
+ERRORS:
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
